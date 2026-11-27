@@ -1,8 +1,8 @@
+// For extra requirements, the Reflection questions are shuffled and used once per round.
 using System;
 
 class Program
 {
-    // Extra: Reflection questions are shuffled and used once per round.
     static void Main()
     {
         while (true)
