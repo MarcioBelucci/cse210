@@ -23,13 +23,16 @@ class Program
             switch (choice.Trim())
             {
                 case "1":
-                    new BreathingActivity().Run();
+                    BreathingActivity breathingActivity = new BreathingActivity();
+                    breathingActivity.Run();
                     break;
                 case "2":
-                    new ReflectingActivity().Run();
+                    ReflectingActivity reflectingActivity = new ReflectingActivity();
+                    reflectingActivity.Run();
                     break;
                 case "3":
-                    new ListingActivity().Run();
+                    ListingActivity listingActivity = new ListingActivity();
+                    listingActivity.Run();
                     break;
                 case "4":
                     return;
