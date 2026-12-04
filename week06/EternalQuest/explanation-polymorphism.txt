@@ -1,0 +1,16 @@
+Polymorphism means "the ability to take on many forms." In object-oriented programming, this principle allows a single line of code to show different behaviors depending on the context or the runtime object type. It is achieved by combining inheritance with method overriding, where a child class overrides a `virtual` or `abstract` method inherited from a parent class.
+
+The primary benefit of polymorphism is code flexibility and extensibility. It allows developers to write clean code that operates on a base type without needing to know the specific derived class at compile time. When new behaviors or derived classes are added to the system, existing code does not need to be modified or rewritten, adhering to clean software design practices.
+
+A practical application of polymorphism is managing a collection of related objects, such as a payroll system with different types of employees. A single list of Employee objects can store both base Employee instances and HourlyEmployee instances. When iterating through the list and calling CalculatePay(), C# dynamically invokes the correct method version for each object type at runtime.
+
+The example:
+
+List<Employee> employees = new List<Employees>();
+employees.Add(new Employee());
+employees.Add(new HourlyEmployee());
+
+foreach (Employee employee in employees) 
+{ 
+    float pay = employee.CalculatePay(); // Polymorphic call: executes the specific method for each type Console.WriteLine(pay); 
+}
