@@ -1,0 +1,51 @@
+Inheritance is an object-oriented programming principle that establishes an "is-a" relationship between classes. It allows a child or derived class to automatically acquire the attributes and methods of a parent or base class directly without retyping them. This simplifies class design and promotes code reuse by eliminating the duplication of common behaviors and properties across related classes.
+
+The main benefit of inheritance is code reuse, as common functionality is defined in a base class and inherited by derived classes rather than retyped, eliminating code duplication. Additionally, inheritance enables substitution (known as the Liskov Substitution Principle), meaning any code designed to work with a base class object can seamlessly accept a derived class object without breaking. To keep the design simple and maintainable, a recommended best practice is to keep inheritance hierarchies shallow, limiting inheritance depth to 3 or 4 levels.
+
+The Homework activity demonstrates inheritance by establishing a base class named Assignment that stores shared attributes—specifically _studentName and _topic—and provides a common GetSummary() method. Specific assignment types, such as MathAssignment and WritingAssignment, inherit from Assignment. This allows derived classes to reuse base member variables and methods without retyping code, while adding their own specialized data—such as section numbers and problem lists for math, or title information for writing.
+
+The following code demonstrates the syntax of inheritance using the : operator to derive MathAssignment from the Assignment base class, as well as the base keyword to invoke the parent constructor:
+
+// Base Class
+
+public class Assignment 
+{
+
+    private string _studentName;
+
+    private string_topic;
+
+    public Assignment(string studentName, string topic) 
+    {
+        _studentName = studentName;
+        _topic = topic;
+    }
+
+    public string GetSummary() 
+    {
+        return $"{_studentName} } {_topic}";
+    }
+}
+
+
+// Derived Class inheriting from Assignment
+
+public class MathAssignment : Assignment
+{
+    private string _textbookSection;
+    private string_problems;
+
+    public MathAssignment (string studentName, string topic, string section, string problems) : base(studentName, topic)
+
+    {
+        _textbookSection = section;
+        _problems = problems;
+    }
+
+    public string GetHomeworkList()
+
+    {
+        return $"Section: {_textbookSection} Problems: {_problems}";
+    }
+
+}
