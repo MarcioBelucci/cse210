@@ -1,14 +1,9 @@
-using System;
-
+// Extra: The player levels up every 500 points and gets a message upon leveling up. The level is calculated from the saved score.
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
-        Console.WriteLine("Hello World! This is the EternalQuest Project.");
-        static void Main(string[] args) 
-        { 
-            GoalManager manager = new GoalManager(); 
-            manager.Start(); 
-        }
+        GoalManager manager = new GoalManager();
+        manager.Start();
     }
 }
