@@ -2,7 +2,7 @@ using System;
 
 class Swimming : Activity
 {
-    private double LapLengthInKilometers = 0.05;
+    private double _lapLengthInKilometers = 0.05;
     private int _laps;
 
     public Swimming(DateTime date, int minutes, int laps) : base(date, minutes)
@@ -12,7 +12,7 @@ class Swimming : Activity
 
     public override double GetDistance()
     {
-        return _laps * LapLengthInKilometers;
+        return _laps * _lapLengthInKilometers;
     }
 
     public override double GetSpeed()
